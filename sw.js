@@ -1,5 +1,5 @@
 /* RDS Processing Speed Test - Service Worker */
-var CACHE = 'prst-v73';
+var CACHE = 'prst-v74';
 var ASSETS = [
   './',
   './index.html',
